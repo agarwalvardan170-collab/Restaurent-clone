@@ -1,0 +1,341 @@
+/**style of header**/
+.header{
+    position:static;
+    width: 100%;
+    height: 100px;
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    place-items: center;
+    font-size: 2rem;
+}
+.leftsider{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    place-items: center;
+  
+}
+button{
+    width:max-content;
+    border-radius: 1rem;
+    background-color: #5254f8;
+}
+.iconheading{
+    font-size: 2rem;
+}
+#icon{
+    width: 60px;
+}
+.middle{
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    padding-left: center;
+    column-gap: 1rem;
+}
+.anchortag{
+    text-decoration: none;
+    color: white;
+    
+  
+}
+
+
+.anchortag:hover{
+  background-color: #b8bafd;
+}
+.buttontag{
+    background-color: rgb(35, 35, 232);
+    height: 50px;
+    width: 100px;
+    color: white;
+    border-radius: 8px;
+    transform: all 0.1s;
+}
+
+
+.buttontag:hover{
+    background-color: #5254f8;
+}
+.menu-btn{
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .middle{
+        display: none;
+    }
+
+    .buttontag{
+        display: none;
+    }
+
+    .menu-btn{
+        display: block;
+    }
+}
+/**finish header**/
+/**main1heading***/
+
+.bg-video{
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+object-fit: cover;
+z-index: -1;
+}
+.main1{
+  width: 100%;
+  min-height: 80vh;
+  position: relative;
+}
+/**endmain1*/
+
+
+
+/*Menupage css*/
+.headings{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3rem;
+    color:yellow;
+ text-align: center;
+ width: 100%;
+ height: 60px;
+}
+.headings:hover{
+            transform: scale(2, 1);
+}
+.box1{
+    background-color: white;
+    width: 70%;
+    height: 80%;
+    border-radius: 12px;
+     
+}
+.imgitem{
+    width:100%;
+    height: 60%;
+    border-radius: 10px;
+}
+.box1item1{
+  display: flex;
+ justify-content: center;
+}
+.spantag{
+    font-size: 1.5rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.box1item2{
+    display: flex;
+    justify-content: space-around;
+}
+/***css end*/
+
+
+/**pizza*/
+.pizza{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("https://media.timeout.com/images/105875009/1024/576/image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(2,1fr);
+   place-items: center;
+    
+}
+
+/**pasta*/
+.pasta{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/040/703/993/small_2x/ai-generated-penne-arrabbiata-a-classic-italian-pasta-dish-generative-ai-photo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(2,1fr);
+   place-items: center;
+    
+}
+
+/**southindian**/
+.southindian{
+    width: 100%;
+    min-height: 120vh;
+    background-image: url("https://ashaval.com/wp-content/uploads/2020/10/SambarCafe-694x420.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(4,500px);
+   place-items: center;
+    
+}
+
+/**phadowalimaggi**/
+.phadowalimaggi{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("https://images.marketingmoves.in/1606/3a3484ec44927b437eb46779cebeff63.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(1,500px);
+   place-items: end;
+   
+}
+
+/**SANDWICH**/
+.sandwitch{
+      width: 100%;
+    min-height: 100vh;
+    background-image: url("https://somethingaboutsandwiches.com/wp-content/uploads/2022/04/ham-sandwich-500x500.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(2,500px);
+   place-items: center;
+   
+}
+
+
+/**thanda**/
+.thanda{
+      width: 100%;
+    min-height: 100vh;
+    background-image: url("https://img.freepik.com/premium-photo/alcohol-cocktail-drinks-bar-counter-pub-restaurant_442337-58476.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(3,500px);
+   place-items: center;
+   
+}
+
+/**shake**/
+
+.devamcafe{
+      width: 100%;
+    min-height: 100vh;
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.ZNrGWE0Gu_35JbKaexT3CgHaHa?cb=thfvnextfalcon3&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(3,500px);
+   place-items: center;
+   
+}
+
+
+/**masaledar ships**/
+.masaledarsips{
+     width: 100%;
+    min-height: 100vh;
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.ZNrGWE0Gu_35JbKaexT3CgHaHa?cb=thfvnextfalcon3&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(3,500px);
+   place-items: center;
+}
+
+/**agra ki chaat**/
+.agrakichat{
+      width: 100%;
+    min-height: 100vh;
+    background-image: url("https://img.freepik.com/premium-photo/image-indian-street-food-pani-puri_1059430-655.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(3,500px);
+   place-items: center;
+}
+
+/**agrakanasta*/
+.agrakanasta{
+      width: 100%;
+    min-height: 100vh;
+    background-image: url("https://img.freepik.com/premium-photo/image-indian-street-food-pani-puri_1059430-655.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(3,500px);
+   place-items: center;
+}
+
+/**chai**/
+.chai{
+     width: 100%;
+    min-height: 100vh;
+    background-image: url("https://png.pngtree.com/thumb_back/fw800/background/20240705/pngtree-traditional-indian-masala-chai-image_15958289.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(3,500px);
+   place-items: center;
+}
+
+/**saamkichai*/
+.saamkichai{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("https://thumbs.dreamstime.com/b/plate-vegetable-pakoras-crispy-fritters-made-mixed-vegetables-gram-flour-served-mint-chutney-isolated-clean-372737700.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition-timing-function: linear;
+    transition-duration: 13s;
+    display: grid;
+   grid-template-columns: repeat(3,400px);
+   grid-template-rows: repeat(3,500px);
+   place-items: center;
+}
